@@ -1,0 +1,12 @@
+Reference,Quantity,Value,Specifications,Footprint,Notes
+U1,1,ESP32-S3-WROOM-1,3.3V Wi-Fi + BLE MCU Module,ESP32-S3-WROOM-1,Main microcontroller
+U2,1,LD1117V33,3.3V Fixed LDO Regulator 800mA,TO-220-3_Vertical,Steps 5V USB down to 3.3V
+J1,1,USB_B,Full-Size USB Type-B Receptacle,USB_B_OST_USB-B1HSxx_Horizontal,Power & native USB data
+"J2, J3",2,Conn_01x16_Pin,2.54mm (0.1 in) Pitch Pin Header,PinHeader_1x16_P2.54mm_Vertical,GPIO & power breakout headers
+C1,1,47uF,+/-20% 25V Aluminum Electrolytic Capacitor,CP_Radial_D5.0mm_P2.00mm,5V input bulk decoupling
+C2,1,1uF,+/-20% 50V Aluminum Electrolytic Capacitor,CP_Radial_D5.0mm_P2.00mm,3.3V regulator output stability
+"C3, C4",2,100nF,+/-10% 50V X7R Ceramic Capacitor (P=2.54mm),C_Disc_D5.0mm_W2.5mm_P2.54mm,3.3V decoupling (C3) & EN reset delay (C4)
+"R2, R3",2,470 Ohm,+/-1% 1/4W Metal Film Resistor,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,EN pull-up (R2) & power LED resistor (R3)
+D1,1,LED,Green Diffused Indicator LED,LED_D5.0mm,3.3V power indicator
+SW2,1,SW_Push,6x6mm SPST-NO Momentary Tactile Switch,SW_PUSH_6mm,Hardware EN reset button
+
